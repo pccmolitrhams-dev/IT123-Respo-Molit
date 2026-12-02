@@ -2,7 +2,11 @@
 <html>
 <head>
    <title>Profile</title>
+   <style>
+      
+   </style>
 </head>
+<link rel="stylesheet" type="text/css" href="style.css">
 <body>
    <img src="360_F_616462083_TtsF9kkmMQbyfwXDkzV0hRIrCIrM4GFO.jpg" width="200" height="200" alt="Profile">
    <h1> Rhams Molit</h1>
@@ -22,6 +26,6 @@
 		<textarea name="message" rows="4" autofocus></textarea><br><br>
 		<input type="submit" value="login">
 </form>
+<marquee><img src="akiraraven-832025-naruto_run.gif"width="200" height="200" alt="Profile"></marquee>
 </body>
 </html>
-<marquee><img src="akiraraven-832025-naruto_run.gif"width="200" height="200" alt="Profile"></marquee>
