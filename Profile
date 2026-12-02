@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Profile</title>
+</head>
+<body>
+   <img src="360_F_616462083_TtsF9kkmMQbyfwXDkzV0hRIrCIrM4GFO.jpg" width="200" height="200" alt="Profile">
+   <h1> Rhams Molit</h1>
+   <p> <u>i'm 20 years old</u></p>
+   <hr>
+   <ul>
+      <li> Gammy</li>
+	  <li> Racing</li>
+	  <li> Motor</li>
+   </ul>
+
+    <a href="mailto:pccmolitrhams@gmail.com">Send me an email</a>
+
+<form>
+	    <input type="text" value="FullName" required><br><br>
+		<input type="email" value="Email" required><br><br>
+		<textarea name="message" rows="4" autofocus></textarea><br><br>
+		<input type="submit" value="login">
+</form>
+</body>
+</html>
+<marquee><img src="akiraraven-832025-naruto_run.gif"width="200" height="200" alt="Profile"></marquee>
