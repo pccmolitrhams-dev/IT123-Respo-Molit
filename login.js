@@ -24,7 +24,7 @@ function login() {
 
         if (attemptsLeft === 0) {
             document.getElementById("btnLogin").disabled = true;
-            alert("Invalid login attempt is zero");
+            alert("Login desable");
         }
     }
 
